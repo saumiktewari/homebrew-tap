@@ -1,7 +1,6 @@
 class AgyAccounts < Formula
   desc "Multi-account switcher for Google Antigravity CLI (agy)"
   homepage "https://github.com/saumiktewari/antigravity-multi-account"
-  version "0.1.1"
   license "MIT"
 
   on_macos do
